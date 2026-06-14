@@ -1,0 +1,96 @@
+@font-face {
+    font-family: 'Chomsky';
+    src: url('/public/Chomsky.woff');
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: sans-serif;
+}
+
+nav {
+    display: flex;
+    gap: 32px;
+    align-items: center;
+    padding: 20px 32px;
+    border-bottom: 1px solid rgb(31, 31, 31);
+}
+
+nav a {
+    color: #888;
+    text-decoration: none;
+    font-size: 17px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+nav a:hover {
+    color: white;
+}
+
+main {
+    padding: 75px 25px;
+}
+
+footer {
+    padding: 25px;
+    border-top: 1px solid rgb(31, 31, 31);
+    color: white;
+    font-size: 13px;
+    text-align: center;
+}
+
+.koncerty-grid, .produkty-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px
+}
+
+.koncert, .produkt {
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+
+}
+
+.koncert img, .produkt img {
+	object-fit: cover;
+}
+
+.koncert img:hover, .produkt img:hover {
+	box-shadow: 10px 10px 0 0 rgba(245, 52, 134, 0.8), -8px -8px;
+    transform: rotate(1deg);
+    transition: 0.5s ease;
+}
+
+.koncert-miasto, .produkt-nazwa {
+	font-size: 20px;
+	letter-spacing: 1px;
+}
+
+.koncert-data, .produkt-cena {
+	margin-top: 5px;
+	letter-spacing: 1px;
+	color: #a09f9f;
+}
+
+.koncert .btn-primary, .produkt .btn-primary {
+	width: 50%;
+	margin-bottom: 10px;
+    padding: 15px 30px;
+	background-color: rgba(245, 52, 134);
+	color: black;
+	text-decoration: none;
+	font-size: 15px;
+	letter-spacing: 3px;
+	text-transform: uppercase;
+    text-align: center;
+}
+

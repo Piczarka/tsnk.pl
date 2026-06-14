@@ -1,0 +1,20 @@
+---
+import '../styles/global.css'
+
+interface Props {
+  src: ImageMetadata
+  produkt: string
+  cena: string
+}
+
+const { src, produkt, cena} = Astro.props
+---
+
+<div class="produkt">
+	<img src={src} alt={ produkt }/>
+	<div class="produkt-info">
+		<p class="produkt-nazwa">{ produkt }</p>
+		<p class="produkt-cena">{ cena }</p>
+	</div>
+	<a href="" class="btn-primary">Kup produkt</a>
+</div>

@@ -1,0 +1,145 @@
+---
+import Base from '../layouts/Base.astro';
+import KartaKoncertu from '../components/KartaKoncertu.astro';
+
+import gdansk from '../images/gdansk-20.06.2026.jpeg';
+import katowice from '../images/katowice-13.06.2026.jpeg';
+import wroclaw from '../images/wrocław 14.06.2026.jpeg';
+import warszawa from '../images/warszawa-12.06.2026.jpeg';
+import poznan from '../images/poznan-19.06.2026.jpeg';
+---
+
+<Base title="TSNK">
+	<section class="hero">
+		<h1>Cheatz <span>&</span> Buffalo</h1>
+		<p class="sub">tsnk tour 2026</p>
+		<div class="cta">
+			<a href="/koncerty" class="btn-primary">Kup bilety</a>
+			<a href="https://open.spotify.com/artist/4ZA66hsvIPVsSelQsobJ0B" class="btn-secondary">Słuchaj muzyki</a>
+		</div>
+	</section>
+
+	<section class="koncerty" id="koncerty">
+		<p class="nadchodzace-koncerty">Nadchodzące koncerty</p>
+		<div class="koncerty-grid">
+			<KartaKoncertu src={warszawa} alt="Warszawa" miasto="Warszawa" data="12.06.2026" link="https://turnup-tickets.pl/cheatz-amp-buffalo-tsnk-tour-12-06-2026-voodoo"/>
+			<KartaKoncertu src={katowice} alt="Katowice" miasto="Katowice" data="13.06.2026" link="https://turnup-tickets.pl/cheatz-amp-buffalo-tsnk-tour-13-06-2026-sixa-13-06-2026"/>
+			<KartaKoncertu src={wroclaw} alt="Wrocław" miasto="Wrocław" data="14.06.2026" link="https://turnup-tickets.pl/cheatz-amp-amp-buffalo-tsnk-tour-14-06-2026-nietota"/>
+			<KartaKoncertu src={poznan} alt="Poznań" miasto="Poznań" data="19.06.2026" link="https://turnup-tickets.pl/cheatz-amp-amp-buffalo-tsnk-tour-19-06-2026-schron-poznan"/>
+			<KartaKoncertu src={gdansk} alt="Gdańsk" miasto="Gdańsk" data="20.06.2026" link="https://turnup-tickets.pl/cheatz-amp-amp-buffalo-tsnk-tour-20-06-2026-scrap-gdansk"/>
+		</div>
+	</section>
+</Base>
+
+<style>
+	.hero {
+		flex-direction: column;
+		gap: 10px;
+	}
+
+	h1 {
+		font-size: 50px;
+		color: #555;
+	}
+
+	h1 span {
+		color: #bebebe;
+	}
+
+	.sub {
+		font-family: 'Chomsky';
+		font-size: 40px;
+		color: white;
+	}
+
+	.cta {
+		display: flex;
+		gap: 15px;
+		margin-top: 15px;
+	}
+
+	.btn-primary {
+		padding: 15px 30px;
+		background-color: rgba(245, 52, 134);
+		color: black;
+		text-decoration: none;
+		font-size: 15px;
+		letter-spacing: 3px;
+		text-transform: uppercase;
+	}
+
+	.btn-secondary {
+    	padding: 15px 30px;
+
+    	background: linear-gradient(
+        	135deg,
+        	rgba(245, 52, 134, 0.18),
+        	rgba(29, 185, 84, 0.18)
+    	);
+
+    	backdrop-filter: blur(20px);
+    	-webkit-backdrop-filter: blur(20px);
+
+    	color: rgb(197, 197, 197);
+    	text-decoration: none;
+    	font-size: 15px;
+    	letter-spacing: 3px;
+    	text-transform: uppercase;
+
+    	border: 1px solid rgba(255, 255, 255, 0.3);
+
+    	box-shadow:
+        	0 8px 32px rgba(0, 0, 0, 0.1),
+        	inset 0 1px 0 rgba(255, 255, 255, 0.5),
+        	inset 0 -1px 0 rgba(255, 255, 255, 0.1),
+        	inset 0 0 20px 5px rgba(255, 255, 255, 0.4);
+
+    	position: relative;
+    	overflow: hidden;
+    	display: inline-block;
+
+    	transition: all 0.3s ease;
+	}
+
+	.btn-secondary::before {
+    	content: "";
+    	position: absolute;
+    	inset: 0;
+    	border-radius: inherit;
+
+    	background: linear-gradient(
+        	135deg,
+        	rgba(245, 52, 134, 0.15),
+        	transparent 50%,
+        	rgba(29, 185, 84, 0.15)
+    	);
+
+    	pointer-events: none;
+	}
+
+	.btn-secondary:hover {
+    	transform: translateY(-2px);
+
+    	background: linear-gradient(
+        	135deg,
+        	rgba(245, 52, 134, 0.25),
+        	rgba(29, 185, 84, 0.25)
+    	);
+
+    	box-shadow:
+        	0 12px 40px rgba(0, 0, 0, 0.15),
+        	inset 0 1px 0 rgba(255, 255, 255, 0.6),
+        	inset 0 0 25px 6px rgba(255, 255, 255, 0.5);
+	}
+
+	.koncerty {
+		margin-top: 100px;
+	}
+
+	.nadchodzace-koncerty {
+		font-size: 18px;
+		letter-spacing: 3px;
+		text-transform: uppercase;
+		margin-bottom: 30px;
+	}
+</style>

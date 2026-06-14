@@ -1,0 +1,23 @@
+---
+import { Image } from 'astro:assets';
+import '../styles/global.css'
+
+interface Props {
+  src: ImageMetadata
+  alt: string
+  miasto: string
+  data: string
+  link: string
+}
+
+const { src, alt, miasto, data, link} = Astro.props
+---
+
+<div class="koncert">
+	<Image src={src} alt={ miasto }/>
+	<div class="koncert-info">
+		<p class="koncert-miasto">{ miasto }</p>
+		<p class="koncert-data">{ data }</p>
+	</div>
+	<a href={ link } class="btn-primary">Kup bilet</a>
+</div>

@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import KartaKoncertu from '../components/KartaKoncertu.astro';
+
+import gdansk from '../images/gdansk-20.06.2026.jpeg';
+import katowice from '../images/katowice-13.06.2026.jpeg';
+import wroclaw from '../images/wrocław 14.06.2026.jpeg';
+import warszawa from '../images/warszawa-12.06.2026.jpeg';
+import poznan from '../images/poznan-19.06.2026.jpeg';
+---
+
+<Base title="TSNK Koncerty">
+    <section class="koncerty" id="koncerty">
+		<h1>Koncerty</h1>
+		<div class="koncerty-grid">
+			<KartaKoncertu src={warszawa} alt="Warszawa" miasto="Warszawa" data="12.06.2026" link="https://turnup-tickets.pl/cheatz-amp-buffalo-tsnk-tour-12-06-2026-voodoo"/>
+			<KartaKoncertu src={katowice} alt="Katowice" miasto="Katowice" data="13.06.2026" link="https://turnup-tickets.pl/cheatz-amp-buffalo-tsnk-tour-13-06-2026-sixa-13-06-2026"/>
+			<KartaKoncertu src={wroclaw} alt="Wrocław" miasto="Wrocław" data="14.06.2026" link="https://turnup-tickets.pl/cheatz-amp-amp-buffalo-tsnk-tour-14-06-2026-nietota"/>
+			<KartaKoncertu src={poznan} alt="Poznań" miasto="Poznań" data="19.06.2026" link="https://turnup-tickets.pl/cheatz-amp-amp-buffalo-tsnk-tour-19-06-2026-schron-poznan"/>
+			<KartaKoncertu src={gdansk} alt="Gdańsk" miasto="Gdańsk" data="20.06.2026" link="https://turnup-tickets.pl/cheatz-amp-amp-buffalo-tsnk-tour-20-06-2026-scrap-gdansk"/>
+		</div>
+	</section>
+</Base>
+
+<style>
+	h1 {
+		font-size: 50px;
+		color: #ffffff;
+        margin-bottom: 10px;
+	}
+</style>
